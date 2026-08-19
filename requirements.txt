@@ -1,0 +1,6 @@
+Plaintext
+
+
+Flask
+Flask-Mail
+gunicorn
